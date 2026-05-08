@@ -1,0 +1,6 @@
+.gradle/
+.android/
+__pycache__/
+venv/
+Downloads/
+Documents/
